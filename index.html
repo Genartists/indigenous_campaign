@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Indigenous Music Today | CULT 120 Awareness Campaign</title>
+  <meta
+    name="description"
+    content="An Indigenous media awareness campaign challenging the stereotype that all Indigenous music is traditional, celebrating contemporary Indigenous artists across electronic, hip-hop, classical, avant-garde, alt-rock, and pop/R&B."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to campaign content</a>
+
+  <!-- Land-based Woven Pigment Accent Strip -->
+  <div class="woven-strip" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Indigenous Music Today Home">
+        <span class="brand-bars" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="brand-text">
+          <strong>INDIGENOUS MUSIC TODAY</strong>
+          <small>CULT 120 Awareness Campaign</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#myths">Myth vs. Reality</a>
+        <a href="#spectrum">Sound Spectrum</a>
+        <a href="#quiz">Quick Check</a>
+        <a href="#takeaway">Takeaway</a>
+        <a href="#credits">Credits</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="control-btn"
+          id="presentToggle"
+          aria-pressed="false"
+          title="Toggle Presentation Mode (larger text for classroom screens)"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+            <path d="M8 21h8M12 17v4"></path>
+          </svg>
+          <span>Present</span>
+        </button>
+        <button
+          type="button"
+          class="control-btn"
+          id="themeToggle"
+          aria-pressed="false"
+          title="Switch between Dark and Light projector themes"
+        >
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span id="themeLabel">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <canvas id="heroWaveCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="hero-content">
+          <div class="stereotype-callout">
+          <span class="eyebrow">The Misconception We’re Challenging</span>
+          <p class="stereotype-quote">
+            <span class="strike-text">“All Indigenous music is traditional.”</span>
+          </p>
+        </div>
+
+        <h1 id="hero-heading" class="hero-title">
+          Not Frozen in Time.<br />
+          <span class="accent-gradient">Turn Up the Frequency.</span>
+        </h1>
+
+        <p class="hero-lead">
+          Too often, mainstream media traps Indigenous cultures in the past. Today, Indigenous
+          artists across Turtle Island are pioneering <strong>electronic, hip-hop, classical,
+          avant-garde, alt-rock, and pop/R&amp;B</strong> blending ancestral knowledge with
+          contemporary sound and reclaiming storytelling on their own terms.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#spectrum" class="btn btn-primary">
+            Explore the Sound Spectrum
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#myths" class="btn btn-secondary">Challenge the Myths</a>
+        </div>
+
+        <ul class="hero-stats" aria-label="Campaign highlights">
+          <li>
+            <strong>6</strong>
+            <span>Modern Genres Featured</span>
+          </li>
+          <li>
+            <strong>Polaris &amp; JUNO</strong>
+            <span>Award-Winning Creators</span>
+          </li>
+          <li>
+            <strong>Living Culture</strong>
+            <span>Tradition &amp; Innovation Together</span>
+          </li>
+        </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: MYTH VS. REALITY -->
+    <section class="section" id="myths" aria-labelledby="myths-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">01 / Deconstructing the Stereotype</span>
+            <h2 id="myths-heading">Myth vs. Reality</h2>
+            <p class="section-intro">
+              Stereotypes flatten hundreds of distinct Nations and living art forms into a single
+              historical caricature. Click each card to uncover the reality behind Indigenous music today.
+            </p>
+          </div>
+          <button type="button" class="btn btn-ghost" id="toggleAllMyths">
+            Reveal All Realities
+          </button>
+        </div>
+
+        <div class="myth-grid">
+          <article class="myth-card" data-revealed="false">
+            <div class="myth-card-top">
+              <span class="pill pill-myth">Myth 01</span>
+              <span class="theme-tag">Sound &amp; Genre</span>
+            </div>
+            <h3 class="myth-statement">
+              “Indigenous music only means ceremonial drums and flutes from the past.”
+            </h3>
+            <div class="reality-box" aria-hidden="true">
+              <span class="pill pill-reality">Reality</span>
+              <p>
+                Traditional music remains sacred and vital, but Indigenous artists also produce
+                chart-topping <strong>EDM, trap, indie rock, operatic piano, industrial, and R&amp;B</strong>.
+                Groups like The Halluci Nation even invented entirely new genres like <em>powwow-step</em>.
+              </p>
+            </div>
+            <button type="button" class="myth-toggle" aria-expanded="false">
+              <span>Reveal Reality</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"></path>
+              </svg>
+            </button>
+          </article>
+
+          <article class="myth-card" data-revealed="false">
+            <div class="myth-card-top">
+              <span class="pill pill-myth">Myth 02</span>
+              <span class="theme-tag">Cultural Continuity</span>
+            </div>
+            <h3 class="myth-statement">
+              “Using modern genres or technology means losing Indigenous authenticity.”
+            </h3>
+            <div class="reality-box" aria-hidden="true">
+              <span class="pill pill-reality">Reality</span>
+              <p>
+                Tradition and modernity are <strong>not opposites</strong>. Contemporary tools from
+                synthesizers to archival digital sampling carry Indigenous languages (like
+                Wolastoqey and Inuktitut), humour, and land-based stories forward to new generations.
+              </p>
+            </div>
+            <button type="button" class="myth-toggle" aria-expanded="false">
+              <span>Reveal Reality</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"></path>
+              </svg>
+            </button>
+          </article>
+
+          <article class="myth-card" data-revealed="false">
+            <div class="myth-card-top">
+              <span class="pill pill-myth">Myth 03</span>
+              <span class="theme-tag">Media Sovereignty</span>
+            </div>
+            <h3 class="myth-statement">
+              “Indigenous musicians are absent from mainstream music and awards.”
+            </h3>
+            <div class="reality-box" aria-hidden="true">
+              <span class="pill pill-reality">Reality</span>
+              <p>
+                Indigenous creators are shaping the forefront of Canadian and global music winning
+                the <strong>Polaris Music Prize</strong>, making <strong>JUNO Award history</strong>
+                in mainstream Alternative and Rap categories, and breaking national radio and streaming records.
+              </p>
+            </div>
+            <button type="button" class="myth-toggle" aria-expanded="false">
+              <span>Reveal Reality</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"></path>
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SOUND SPECTRUM -->
+    <section class="section section-alt" id="spectrum" aria-labelledby="spectrum-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">02 / Authentic Indigenous Voices</span>
+            <h2 id="spectrum-heading">The Contemporary Sound Spectrum</h2>
+            <p class="section-intro">
+              Six Indigenous artists. Six distinct genres. Filter by sound or open any artist
+              spotlight to explore their Nation, breakthrough works, and official listening links.
+            </p>
+          </div>
+          <p class="filter-status" id="filterStatus" aria-live="polite">
+            Showing 6 of 6 artists
+          </p>
+        </div>
+
+        <div class="filter-bar" role="toolbar" aria-label="Filter artists by genre">
+          <button type="button" class="filter-pill is-active" data-filter="all">All Genres (6)</button>
+          <button type="button" class="filter-pill" data-filter="electronic">Electronic / Powwow-Step</button>
+          <button type="button" class="filter-pill" data-filter="hiphop">Hip-Hop / Rap</button>
+          <button type="button" class="filter-pill" data-filter="classical">Classical / Experimental</button>
+          <button type="button" class="filter-pill" data-filter="avantgarde">Avant-Garde</button>
+          <button type="button" class="filter-pill" data-filter="altrock">Alt-Rock / Soul</button>
+          <button type="button" class="filter-pill" data-filter="pop">Pop / R&amp;B</button>
+        </div>
+
+        <div class="artist-grid" id="artistGrid">
+          <!-- Populated dynamically from script.js so cards & modals share one verified data source -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: QUICK INTERACTIVE QUIZ -->
+    <section class="section" id="quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="quiz-shell">
+          <div class="quiz-header">
+            <span class="eyebrow">03 / Interactive Sound Check</span>
+            <h2 id="quiz-heading">Can You Match the Sound?</h2>
+            <p class="section-intro">
+              Test what you’ve discovered about contemporary Indigenous music with three quick questions.
+            </p>
+          </div>
+
+          <div class="quiz-card" id="quizContainer">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TAKEAWAY & DISCOVERY HUB -->
+    <section class="section section-alt" id="takeaway" aria-labelledby="takeaway-heading">
+      <div class="container">
+        <div class="takeaway-banner">
+          <span class="eyebrow">04 / The Takeaway</span>
+          <h2 id="takeaway-heading">Listen Beyond the Stereotype</h2>
+          <p class="takeaway-quote">
+            Indigenous music is not a relic in a museum, it is a living, evolving force across
+            every stage, chart, and playlist. Supporting Indigenous creators means listening to
+            their work year-round, crediting their Nations, and letting Indigenous artists define
+            their own stories.
+          </p>
+        </div>
+
+        <div class="hub-grid">
+          <a class="hub-card" href="https://www.cbc.ca/music/explore/indigenous" target="_blank" rel="noopener noreferrer">
+            <span class="hub-kicker">Radio &amp; Playlists</span>
+            <h3>CBC Music Indigenous</h3>
+            <p>
+              Home of Reclaimed curated mixes, interviews, and emerging Indigenous music
+              spanning rock, hip-hop, folk, and electronic scenes.
+            </p>
+            <span class="hub-link">Explore CBC Music →</span>
+          </a>
+
+          <a class="hub-card" href="https://imaginenative.org/" target="_blank" rel="noopener noreferrer">
+            <span class="hub-kicker">Festival &amp; Media Arts</span>
+            <h3>imagineNATIVE</h3>
+            <p>
+              The world’s largest presenter of Indigenous screen content, showcasing film, music
+              videos, audio storytelling, and digital media arts.
+            </p>
+            <span class="hub-link">Visit imagineNATIVE →</span>
+          </a>
+
+          <a class="hub-card" href="https://www.nfb.ca/indigenous-cinema/" target="_blank" rel="noopener noreferrer">
+            <span class="hub-kicker">Free Streaming Archive</span>
+            <h3>NFB Indigenous Cinema</h3>
+            <p>
+              Stream documentaries, music features, and short films created by First Nations,
+              Inuit, and Métis directors through the National Film Board of Canada.
+            </p>
+            <span class="hub-link">Watch on NFB →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 6: CREDITS & ATTRIBUTION FOOTER -->
+  <footer class="site-footer" id="credits">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="eyebrow">Campaign Attribution &amp; Sources</span>
+          <h2>Credits &amp; Acknowledgements</h2>
+          <p class="footer-note">
+            Created for <strong>CULT 120: Indigenous Perspectives on Music, Film and Media</strong>
+            (Humber Polytechnic, Fall 2026). All artist names, Nation affiliations, albums,
+            promotional photographs, and awards belong to their respective creators, photographers,
+            and organizations, and are included here for educational awareness.
+          </p>
+        </div>
+
+        <div class="sources-columns">
+          <div>
+            <h3>Official Artist Websites</h3>
+            <ul>
+              <li><a href="https://thehallucination.com/" target="_blank" rel="noopener noreferrer">The Halluci Nation (thehallucination.com)</a></li>
+              <li><a href="https://snottynoserezkids.com/" target="_blank" rel="noopener noreferrer">Snotty Nose Rez Kids (snottynoserezkids.com)</a></li>
+              <li><a href="https://jeremydutcher.com/" target="_blank" rel="noopener noreferrer">Jeremy Dutcher (jeremydutcher.com)</a></li>
+              <li><a href="https://tanyatagaq.com/" target="_blank" rel="noopener noreferrer">Tanya Tagaq (tanyatagaq.com)</a></li>
+              <li><a href="https://aysanabee.com/" target="_blank" rel="noopener noreferrer">Aysanabee (aysanabee.com)</a></li>
+              <li><a href="https://tiawood.ca/" target="_blank" rel="noopener noreferrer">Tia Wood (tiawood.ca)</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Reference &amp; Media Sources</h3>
+            <ul>
+              <li><a href="https://www.thecanadianencyclopedia.ca/" target="_blank" rel="noopener noreferrer">The Canadian Encyclopedia — Artist Biographies</a></li>
+              <li><a href="https://polarismusicprize.ca/" target="_blank" rel="noopener noreferrer">Polaris Music Prize — Winner &amp; Shortlist Archives</a></li>
+              <li><a href="https://junoawards.ca/" target="_blank" rel="noopener noreferrer">The JUNO Awards — Nominee &amp; Winner Records</a></li>
+              <li><a href="https://www.cbc.ca/music/indigenous" target="_blank" rel="noopener noreferrer">CBC Music Indigenous Coverage</a></li>
+              <li><a href="https://imaginenative.org/" target="_blank" rel="noopener noreferrer">imagineNATIVE Film + Media Arts Festival</a></li>
+              <li><a href="https://www.nfb.ca/indigenous-cinema/" target="_blank" rel="noopener noreferrer">National Film Board of Canada (NFB)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>CULT 120 Indigenous Media Awareness Campaign · Solo Project</span>
+        <!-- <a href="#top">Back to top ↑</a> -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- ARTIST SPOTLIGHT MODAL -->
+  <div class="modal-backdrop" id="artistModal" role="dialog" aria-modal="true" aria-labelledby="modalArtistName" hidden>
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <div class="modal-nav-group">
+          <button type="button" class="icon-btn" id="modalPrev" aria-label="Previous artist" title="Previous artist (Left Arrow)">
+            ←
+          </button>
+          <span class="modal-counter" id="modalCounter">1 / 6</span>
+          <button type="button" class="icon-btn" id="modalNext" aria-label="Next artist" title="Next artist (Right Arrow)">
+            →
+          </button>
+        </div>
+        <button type="button" class="icon-btn" id="modalClose" aria-label="Close spotlight" title="Close (Esc)">
+          ✕
+        </button>
+      </div>
+
+      <div class="modal-visual">
+        <img id="modalArtistPhoto" class="modal-photo" src="" alt="" />
+        <canvas id="modalWaveCanvas" aria-hidden="true"></canvas>
+        <div class="modal-visual-overlay">
+          <span class="genre-badge" id="modalGenre"></span>
+          <h2 id="modalArtistName"></h2>
+          <p class="modal-nation" id="modalNation"></p>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-section">
+          <h3>How They Challenge the Stereotype</h3>
+          <p id="modalChallenge"></p>
+        </div>
+
+        <div class="modal-two-col">
+          <div class="modal-section">
+            <h3>Milestones &amp; Recognition</h3>
+            <ul id="modalAwards" class="clean-list"></ul>
+          </div>
+          <div class="modal-section">
+            <h3>Essential Tracks &amp; Albums</h3>
+            <ul id="modalTracks" class="clean-list"></ul>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <a id="modalYoutube" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+            Listen on YouTube ↗
+          </a>
+          <a id="modalSpotify" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">
+            Find on Spotify ↗
+          </a>
+          <a id="modalWebsite" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer">
+            Official Site ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Presentation Mode Hint Pill -->
+  <div class="present-bar" id="presentBar" hidden aria-live="polite">
+    <span><strong>Presentation Mode</strong> · Use <kbd>1</kbd>–<kbd>5</kbd> to jump sections, <kbd>←</kbd>/<kbd>→</kbd> inside spotlights, <kbd>Esc</kbd> to close</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
