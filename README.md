@@ -1,4 +1,4 @@
-# Not Frozen in Time — Indigenous Music Today
+# Indigenous Music Today
 
 **CULT 120: Indigenous Perspectives on Music, Film and Media**  
 **Creative Assignment:** Indigenous Media Awareness Campaign (Solo)
