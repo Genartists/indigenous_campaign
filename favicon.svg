@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Indigenous Music Today audio wave icon">
+  <!-- Deep Cedar Pine rounded badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1A3B31" />
+  <rect x="4.5" y="4.5" width="55" height="55" rx="11.5" fill="none" stroke="#F4EDE0" stroke-opacity="0.2" stroke-width="1.5" />
+
+  <!-- Subtle birch center axis -->
+  <line x1="9" y1="32" x2="55" y2="32" stroke="#F4EDE0" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Sun copper echo harmonic wave -->
+  <path
+    d="M9 32 C 13 32, 14 24, 18 24 C 22 24, 24 44, 28 44 C 32 44, 33 17, 37 17 C 41 17, 43 40, 47 40 C 50 40, 51 32, 55 32"
+    fill="none"
+    stroke="#E5A83B"
+    stroke-opacity="0.88"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Primary bold Red Ochre audio waveform -->
+  <path
+    d="M9 32 C 13 32, 15 21, 19 21 C 23 21, 25 48, 30 48 C 35 48, 36 14, 41 14 C 45 14, 47 38, 50 38 C 52 38, 53 32, 55 32"
+    fill="none"
+    stroke="#E05234"
+    stroke-width="4.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
